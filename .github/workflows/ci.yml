@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: リンク切れと、指している手元のファイルを確かめる
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --exclude-loopback
+            --include-fragments
+            --root-dir ${{ github.workspace }}
+            --max-retries 3
+            --retry-wait-time 10
+            '*.html' '*.md'
