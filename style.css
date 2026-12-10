@@ -109,7 +109,8 @@ h2 [lang="en"] {
   list-style: none;
 }
 
-.apps a {
+.apps a,
+.apps .card {
   display: grid;
   grid-template-columns: 64px 1fr;
   grid-template-rows: auto auto;
