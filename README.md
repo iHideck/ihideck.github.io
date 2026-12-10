@@ -26,5 +26,6 @@ main に push すると、GitHub Pages が直下のファイルをそのまま�
 | `index.html` | サイトの 1 枚だけのページ |
 | `style.css` | 見た目 |
 | `icons/` | アプリのアイコン |
+| `icons/ihideck-studio*` | 屋号 iHideck Studio のロゴ。ファビコンと上の帯に使う。白い縁取りは暗い背景で頭と触角を見せるためのもの |
 | `googleab130f9a425a9929.html` | Google Search Console の所有者の確認のファイル。消すと確認が外れる |
 | `.nojekyll` | GitHub Pages に Jekyll を通させず、ファイルをそのまま出させる |
