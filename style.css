@@ -70,6 +70,12 @@ a {
   text-decoration: none;
 }
 
+.brand img {
+  display: block;
+  width: auto;
+  height: 36px;
+}
+
 .hero {
   padding: 40px 0 16px;
 }
