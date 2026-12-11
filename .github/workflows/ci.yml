@@ -14,6 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: リンク切れと、指している手元のファイルを確かめる
+        # x.com は GitHub のランナーからの読み込みを、User-Agent に関係なく 403 で拒むため、確かめられない
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
@@ -21,6 +22,7 @@ jobs:
             --exclude-loopback
             --include-fragments
             --root-dir ${{ github.workspace }}
+            --exclude '^https://x.com/'
             --max-retries 3
             --retry-wait-time 10
             '*.html' '*.md'
